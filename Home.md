@@ -2,11 +2,12 @@
 
 ## Building RunCat_for_windows
 
-Dotnet version 5+ is required
+Dotnet version 5.0+ is required.
 
-Is is available from MS website - https://dotnet.microsoft.com/en-us/download
+It is available from MS website - https://dotnet.microsoft.com/en-us/download
 
 ```
+# .NET version
 PS RunCat_for_windows> dotnet --version
 6.0.201
 
