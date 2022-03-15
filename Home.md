@@ -14,3 +14,5 @@ PS RunCat_for_windows> dotnet --version
 # Build command example
 dotnet publish --output "E:\RunCat_for_windows\RunCat\bin" --runtime win-x64 --configuration Release -p:PublishSingleFile=true --self-contained true
 ```
+
+![Animation](https://user-images.githubusercontent.com/101606924/158281854-5eb6f680-100b-483e-bc50-ef2b810f9ee2.gif)
